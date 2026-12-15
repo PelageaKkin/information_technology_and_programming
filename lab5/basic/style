@@ -1,0 +1,64 @@
+/* Применяем border-box ко всем элементам */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+/* Flex-контейнер */
+.tariffs-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch; /* Карточки растягиваются по высоте */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Блок с width/height/margin/padding/border */
+.tariff-card {
+    flex: 1; /* Все карточки одинаковой ширины */
+    background: white;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* align-self (выравниваем кнопку в премиум-карточке) */
+.tariff-card--premium {
+    border-color: #e6a800;
+    background-color: #fffdf5;
+}
+
+.tariff-card--premium .btn {
+    align-self: center;
+    background-color: #e6a800;
+    margin-top: auto; /* Прижимаем кнопку к низу */
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
