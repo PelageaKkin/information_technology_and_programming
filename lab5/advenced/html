@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Управление закупками</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Sticky сайдбар (требование) -->
+        <aside class="sticky-sidebar">
+            <h2>Фильтры</h2>
+            <p>Поставщики</p>
+            <p>Тендеры</p>
+        </aside>
+
+        <!-- Рабочая область -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="logo">Панель закупок</div>
+                <div class="user-profile">Менеджер</div>
+            </header>
+
+            <div class="tender-list">
+                <h1>Активные поставки</h1>
+                
+                <div class="tender-card">
+                    <div class="tender-info">
+                        <h3>Поставка №101</h3>
+                        <!-- Демонстрация min-width: 0 и сжатия текста -->
+                        <p class="tender-desc">Очень длинное описание тендера на поставку офисной техники, которое должно сжиматься.</p>
+                    </div>
+                    <div class="tender-status">В пути</div>
+                    <div class="tender-price">150 000 ₽</div>
+                </div>
+
+                <div class="tender-card">
+                    <div class="tender-info">
+                        <h3>Поставка №102</h3>
+                        <p class="tender-desc">Поставка мебели.</p>
+                    </div>
+                    <div class="tender-status">Ожидание</div>
+                    <div class="tender-price">80 000 ₽</div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
