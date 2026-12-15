@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Каркас -->
+    <div class="app-layout">
+        <!-- Боковая панель -->
+        <aside class="sidebar">
+            <nav>Меню<br>Договоры<br>Акты<br>Обращения</nav>
+        </aside>
+
+        <!-- Рабочая область -->
+        <main class="main-area">
+            <header class="top-bar">
+                <h1>Активные договоры</h1>
+            </header>
+
+            <div class="content-wrapper">
+                <!-- Блок для демонстрации схлопывания margin -->
+                <div class="margin-collapse-demo">
+                    <div class="box-collapse">Блок 1</div>
+                    <div class="box-collapse">Блок 2</div>
+                </div>
+
+                <!-- Сетка карточек с flex-wrap -->
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Договор №123</h3>
+                        <p class="long-text">Очень длинное название услуги, которое не влезает в одну строку и должно обрезаться троеточием.</p>
+                    </div>
+                    <div class="card order-first">
+                        <h3>Договор №456 (Важный)</h3>
+                        <p>Срок действия: 1 год</p>
+                    </div>
+                    <div class="card">
+                        <h3>Договор №789</h3>
+                        <p>Срок действия: 6 месяцев</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
