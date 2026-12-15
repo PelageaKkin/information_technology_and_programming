@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { font-family: sans-serif; background: #f0f2f5; }
+
+/* Основной каркас */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sticky боковая панель (требование) */
+.sticky-sidebar {
+    width: 250px;
+    background: #fff;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Карточки */
+.tender-card {
+    display: flex;
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    align-items: center;
+    gap: 15px;
+}
+
+.tender-info {
+    /* flex-grow: 1 (занимает свободное место), flex-shrink: 1 (может сжиматься), flex-basis: 60% */
+    flex: 1 1 60%;
+    /* КРИТИЧЕСКИ ВАЖНО для обрезки текста во flex (требование) */
+    min-width: 0; 
+}
+
+.tender-desc {
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tender-status {
+    flex: 0 0 100px; /* Не растет, не сжимается, фиксированная ширина */
+    background: #e3f2fd;
+    color: #0d47a1;
+    text-align: center;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.tender-price {
+    flex: 0 0 120px; /* Фиксированная ширина */
+    font-weight: bold;
+    text-align: right;
+}
+
+/* АДАПТИВНОСТЬ (требование: flex-direction: row -> column) */
+@media (max-width: 1024px) {
+    /* При ширине меньше 1024px перестраиваем в колонку */
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sticky-sidebar {
+        width: 100%;
+        height: auto;
+        position: static; /* Отключаем sticky на мобильных */
+    }
+
+    .tender-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tender-info, .tender-status, .tender-price {
+        flex: 1 1 auto; /* Сбрасываем жесткие размеры */
+        width: 100%;
+    }
+}
