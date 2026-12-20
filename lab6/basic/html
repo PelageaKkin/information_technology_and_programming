@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель показателей филиалов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">Показатели филиалов — Вариант 11</h1>
+    </header>
+
+    <!-- Grid-контейнер: сетка 3×2 -->
+    <main class="branches">
+        <article class="branch">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Север»</h2>
+                <span class="branch__status branch__status--ok">План 105%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 4 200 000 ₽</p>
+        </article>
+
+        <article class="branch">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Юг»</h2>
+                <span class="branch__status branch__status--warn">План 82%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 3 100 000 ₽</p>
+        </article>
+
+        <article class="branch">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Запад»</h2>
+                <span class="branch__status branch__status--ok">План 98%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 3 850 000 ₽</p>
+        </article>
+
+        <!-- Блок с span 2 (занимает две колонки) -->
+        <article class="branch branch--wide">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Восток» (сводный)</h2>
+                <span class="branch__status branch__status--bad">План 64%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 1 900 000 ₽</p>
+        </article>
+
+        <article class="branch">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Центр»</h2>
+                <span class="branch__status branch__status--ok">План 110%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 5 600 000 ₽</p>
+        </article>
+
+        <article class="branch">
+            <div class="branch__head">
+                <h2 class="branch__name">Филиал «Урал»</h2>
+                <span class="branch__status branch__status--warn">План 88%</span>
+            </div>
+            <p class="branch__revenue">Выручка: 2 750 000 ₽</p>
+        </article>
+    </main>
+</body>
+</html>
