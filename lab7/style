@@ -1,0 +1,138 @@
+/* ===== Базовые стили ===== */
+:root {
+    --nature-green: #4B8E4E;
+    --sunny-orange: #F29D38;
+    --soft-cream: #F4F9F4;
+    --text-color: #3E3A39;
+    --card-bg: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--soft-cream);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* ===== Блок: rules-page ===== */
+.rules-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.rules-page__title {
+    color: var(--nature-green);
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.rules-page__intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ===== Блок: accordion ===== */
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Элемент: accordion__item */
+.accordion__item {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Псевдокласс :hover для карточки */
+.accordion__item:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Элемент: accordion__summary */
+.accordion__summary {
+    padding: 20px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--nature-green);
+    cursor: pointer;
+    list-style: none; /* Убираем стандартный маркер */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Убираем маркер в Chrome/Safari */
+.accordion__summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Псевдокласс: доступность для клавиатуры */
+.accordion__summary:focus {
+    outline: 3px solid var(--sunny-orange);
+    outline-offset: -3px;
+    background-color: #f9f9f9;
+}
+
+/* Псевдокласс: активация при клике */
+.accordion__summary:active {
+    background-color: #f0f0f0;
+}
+
+/* Псевдоэлемент ::after (стрелочка/плюсик) */
+.accordion__summary::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--sunny-orange);
+    transition: transform 0.3s ease;
+}
+
+/* При открытии поворачиваем плюс на 45 градусов */
+.accordion__item[open] .accordion__summary::after {
+    transform: rotate(45deg);
+}
+
+/* ===== ПЛАВНАЯ АНИМАЦИЯ РАСКРЫТИЯ ===== */
+.accordion__content-wrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease-out;
+}
+
+.accordion__item[open] .accordion__content-wrapper {
+    grid-template-rows: 1fr;
+}
+
+.accordion__content {
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+.accordion__item[open] .accordion__content {
+    padding-bottom: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+/* Псевдоэлемент ::marker для маркеров списка */
+.accordion__list {
+    margin-left: 20px;
+}
+
+.accordion__list-item::marker {
+    color: var(--sunny-orange);
+    font-size: 1.2em;
+}
