@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка клиента в CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crm-card">
+        <header class="crm-card__header">
+            <h1 class="crm-card__title">ООО «Ромашка»</h1>
+            <span class="crm-card__manager">Менеджер: Сапронова П. Д.</span>
+        </header>
+
+        <aside class="crm-card__sidebar">
+            <h2>Контакты и статус</h2>
+            <p>Телефон: +7 (999) 123-45-67</p>
+            <p>Статус: <strong>Активный клиент</strong></p>
+        </aside>
+
+        <section class="crm-card__orders">
+            <h2>История заказов</h2>
+            <ul>
+                <li>Заказ №101 — 120 000 ₽</li>
+                <li>Заказ №102 — 85 000 ₽</li>
+                <li>Заказ №103 — 240 000 ₽</li>
+            </ul>
+        </section>
+
+        <section class="crm-card__contracts">
+            <h2>Договоры</h2>
+            <p>Основной договор №Д-2026/01 — действует до 31.12.2026.</p>
+        </section>
+
+        <section class="crm-card__tasks">
+            <h2>Текущие задачи менеджера</h2>
+            <ol>
+                <li>Отправить коммерческое предложение</li>
+                <li>Согласовать скидку 5%</li>
+                <li>Позвонить по продлению договора</li>
+            </ol>
+        </section>
+    </div>
+</body>
+</html>
