@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления закупками и снабжением</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="procurement">
+        <header class="procurement__header">
+            <h1 class="procurement__title">Панель управления закупками и снабжением</h1>
+            <span class="procurement__role">Отдел снабжения</span>
+        </header>
+
+        <aside class="procurement__sidebar">
+            <h2>Разделы</h2>
+            <ul>
+                <li>Поставщики</li>
+                <li>Тендеры</li>
+                <li>График поставок</li>
+            </ul>
+        </aside>
+
+        <main class="procurement__main">
+            <section class="suppliers">
+                <h2 class="suppliers__title">Поставщики</h2>
+                <div class="suppliers__grid">
+                    <article class="supplier-card">
+                        <h3>ООО «ТехноСнаб»</h3>
+                        <p>Рейтинг: 4.8 / 5</p>
+                    </article>
+                    <article class="supplier-card">
+                        <h3>АО «ПромКомплект»</h3>
+                        <p>Рейтинг: 4.5 / 5</p>
+                    </article>
+                    <article class="supplier-card">
+                        <h3>ИП Смирнов</h3>
+                        <p>Рейтинг: 4.2 / 5</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="tenders">
+                <h2 class="tenders__title">Активные тендеры</h2>
+                <div class="tenders__grid">
+                    <article class="tender-card">
+                        <h3>Тендер №T-10</h3>
+                        <p>Офисная техника — 1 200 000 ₽</p>
+                    </article>
+                    <article class="tender-card">
+                        <h3>Тендер №T-11</h3>
+                        <p>Кабельная продукция — 450 000 ₽</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="schedule">
+                <h2 class="schedule__title">График поставок</h2>
+                <p>Ближайшая поставка: 20.12.2026 — ООО «ТехноСнаб».</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
