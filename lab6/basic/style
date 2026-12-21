@@ -1,0 +1,88 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background-color: #1f3a5f;
+    color: #fff;
+    border-radius: 8px;
+}
+
+/* Сетка 3×2 через repeat() и minmax() */
+.branches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+}
+
+/* Карточка филиала */
+.branch {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+}
+
+/* Позиционирование по линиям + сокращение span */
+.branch--wide {
+    grid-column: 1 / span 2; /* с 1-й линии занять 2 колонки */
+    border-left-color: #e74c3c;
+    background-color: #fdf2e9;
+}
+
+/* Flexbox внутри блока */
+.branch__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.branch__name {
+    font-size: 1.1rem;
+}
+
+.branch__revenue {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1f3a5f;
+}
+
+.branch__status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.branch__status--ok {
+    background-color: #27ae60;
+}
+
+.branch__status--warn {
+    background-color: #f39c12;
+}
+
+.branch__status--bad {
+    background-color: #e74c3c;
+}

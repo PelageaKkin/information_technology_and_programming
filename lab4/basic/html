@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кулинарный блог</title>
+    <!--  ВНЕШНИЙ СПОСОБ -->
+    <link rel="stylesheet" href="style.css">
+    <!--  ВНУТРЕННИЙ СПОСОБ -->
+    <style>
+        .tag-internal {
+            color: rgb(200, 50, 50); /* RGB */
+            text-align: center;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <!-- ID селектор -->
+    <h1 id="main-title">Мой кулинарный блог</h1>
+
+    <main class="recipes-container">
+        <article class="recipe-card">
+            <h2 class="recipe-title">Паста Карбонара</h2>
+            <p class="recipe-desc">Классическая итальянская паста с беконом и сыром.</p>
+            <!-- Селектор класса -->
+            <p class="recipe-category">Категория: Основные блюда</p>
+        </article>
+
+        <article class="recipe-card">
+            <h2 class="recipe-title">Шоколадный брауни</h2>
+            <p class="recipe-desc">Влажный шоколадный десерт.</p>
+            <p class="recipe-category">Категория: Выпечка</p>
+        </article>
+
+        <!-- Внутренний CSS -->
+        <p class="tag-internal">Теги: #ужин #десерт </p>
+    </main>
+
+    <footer>
+        <!--  ВСТРОЕННЫЙ СПОСОБ -->
+        <p style="color: navy; text-align: right;">© 2026 Кулинарный блог</p>
+    </footer>
+</body>
+</html>

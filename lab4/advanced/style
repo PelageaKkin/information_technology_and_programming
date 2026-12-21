@@ -1,0 +1,112 @@
+/* Универсальный селектор */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #f9f9f9; /* HEX */
+    color: #333;
+}
+
+/* Групповой селектор */
+h1, h2 {
+    color: #2c3e50;
+}
+
+/* СЕЛЕКТОР ID (высокая специфичность) */
+#main-title {
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #2c3e50;
+    padding: 20px;
+}
+
+/* Навигация (СЕЛЕКТОР ПОТОМКА nav a) */
+.alphabet-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #34495e;
+    padding: 10px;
+    gap: 15px;
+}
+
+.alphabet-nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    transition: background 0.3s;
+}
+
+/* ПСЕВДОКЛАСС :hover */
+.alphabet-nav a:hover {
+    background-color: #e74c3c;
+    border-radius: 4px;
+}
+
+.content {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Селектор атрибута и псевдокласс :focus */
+.search-input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.search-input[type="text"]:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5); /* RGBA */
+}
+
+.glossary-list {
+    display: grid;
+    gap: 15px;
+}
+
+.term-card {
+    background-color: #ffffff;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* ПСЕВДОКЛАССЫ :first-child и :nth-child */
+.term-card:first-child {
+    background-color: #e8f4f8;
+}
+
+.term-card:nth-child(even) {
+    border-left-color: #e74c3c;
+}
+
+.term-name {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+/* ПСЕВДОЭЛЕМЕНТ ::first-letter (первая буква описания) */
+.term-desc::first-letter {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* ПСЕВДОЭЛЕМЕНТ ::before (добавляет маркер перед термином) */
+.term-name::before {
+    content: "■ ";
+    color: #3498db;
+    font-size: 0.9rem;
+}

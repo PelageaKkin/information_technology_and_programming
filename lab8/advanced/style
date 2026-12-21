@@ -1,0 +1,210 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* CSS-переменные для темы */
+:root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #111111;
+    --muted: #666666;
+    --accent: #c0392b;
+    --border: #e0e0e0;
+    --radius: 8px;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.portfolio {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Шапка с max-content / min-content */
+.portfolio__header {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.portfolio__brand {
+    font-weight: 700;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.portfolio__nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.portfolio__link {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.95rem;
+}
+
+.portfolio__link:hover {
+    color: var(--accent);
+}
+
+.portfolio__main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Hero: крупная типографика через clamp() */
+.hero {
+    padding: 60px 0;
+}
+
+.hero__title {
+    font-size: clamp(2.2rem, 6vw, 5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+}
+
+.hero__subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    color: var(--muted);
+}
+
+/* Сетка проектов: сложная с min-content / 1fr */
+.projects {
+    margin-bottom: 50px;
+}
+
+.projects__title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.projects__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 20px;
+}
+
+.project {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* Анимация появления без JS */
+    animation: fadeInUp 0.8s ease both;
+}
+
+.project:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.project:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.project:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.project--featured {
+    grid-column: span 2;
+    min-width: min-content;
+}
+
+.project--wide {
+    grid-column: span 2;
+}
+
+.project__cover {
+    height: 120px;
+    display: grid;
+    place-items: center;
+    background-color: #ececec;
+    color: var(--muted);
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: var(--radius);
+}
+
+.project__name {
+    font-size: 1.15rem;
+}
+
+.project__meta {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.about {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+    max-width: 700px;
+}
+
+.about__title {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.about__text {
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.portfolio__footer {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+/* Ключевые кадры анимации появления */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 640px) {
+    .portfolio__header {
+        grid-template-columns: 1fr;
+        justify-items: start;
+    }
+
+    .portfolio__nav {
+        justify-content: flex-start;
+    }
+
+    .project--featured,
+    .project--wide {
+        grid-column: auto;
+    }
+}

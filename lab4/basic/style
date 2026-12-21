@@ -1,0 +1,49 @@
+/* Универсальный селектор */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Селектор тега */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fdf5e6; /* HEX (Old Lace) */
+    padding: 20px;
+}
+
+/* Групповой селектор */
+h1, h2 {
+    color: #8b4513; /* HEX (Saddle Brown) */
+    margin-bottom: 10px;
+}
+
+/* ID селектор */
+#main-title {
+    text-align: center;
+    text-decoration: underline;
+}
+
+.recipes-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.recipe-card {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #d2691e;
+}
+
+.recipe-desc {
+    color: rgb(80, 80, 80); /* RGB */
+    margin-bottom: 10px;
+}
+
+/* Именованный цвет */
+.recipe-category {
+    color: darkgreen; 
+    font-weight: bold;
+}

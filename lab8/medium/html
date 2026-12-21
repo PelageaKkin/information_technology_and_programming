@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочный центр - Средний уровень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="help-center">
+    <header class="help-center__header">
+        <h1 class="help-center__logo">Справочный центр</h1>
+    </header>
+
+    <div class="help-center__layout">
+        <!-- Сайдбар с оглавлением -->
+        <aside class="toc">
+            <h2 class="toc__title">Оглавление</h2>
+            <nav class="toc__nav">
+                <ul class="toc__list">
+                    <li class="toc__item"><a href="#article-1" class="toc__link">Как оформить заявку</a></li>
+                    <li class="toc__item"><a href="#article-2" class="toc__link">Работа с договорами</a></li>
+                    <li class="toc__item"><a href="#article-3" class="toc__link">Частые ошибки</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Основная область со статьями -->
+        <main class="articles">
+            <article class="article" id="article-1">
+                <h2 class="article__title">Как оформить заявку</h2>
+                <p class="article__text">Заявка оформляется через личный кабинет корпоративного клиента. Выберите раздел «Обращения» и заполните форму.</p>
+            </article>
+
+            <article class="article" id="article-2">
+                <h2 class="article__title">Работа с договорами</h2>
+                <p class="article__text">Активные договоры отображаются в одноименном разделе. Для продления срока действия обратитесь к менеджеру.</p>
+            </article>
+
+            <article class="article" id="article-3">
+                <h2 class="article__title">Частые ошибки</h2>
+                <p class="article__text">Если данные не сохраняются, проверьте заполнение обязательных полей и корректность формата дат.</p>
+            </article>
+        </main>
+    </div>
+
+    <footer class="help-center__footer">
+        <p>&copy; 2026 Справочный центр. Вариант 11.</p>
+    </footer>
+</body>
+</html>

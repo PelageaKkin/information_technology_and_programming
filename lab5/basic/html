@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Управление тарифами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Управление тарифами</h1>
+    </header>
+
+    <!-- Flex-контейнер -->
+    <main class="tariffs-container">
+        <!-- Карточка 1 -->
+        <div class="tariff-card">
+            <h2>Базовый</h2>
+            <p>1000 ₽ / мес</p>
+            <button class="btn">Выбрать</button>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="tariff-card">
+            <h2>Оптимальный</h2>
+            <p>2500 ₽ / мес</p>
+            <button class="btn">Выбрать</button>
+        </div>
+
+        <!-- Карточка 3 (с модификатором) -->
+        <div class="tariff-card tariff-card--premium">
+            <h2>Премиум</h2>
+            <p>5000 ₽ / мес</p>
+            <button class="btn">Выбрать</button>
+        </div>
+    </main>
+</body>
+</html>

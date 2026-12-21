@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Демонстрация content-box vs border-box (требование) */
+.content-box-demo {
+    box-sizing: content-box; /* Ширина + padding + border = реальная ширина */
+    width: 300px;
+    padding: 20px;
+    border: 5px solid red;
+}
+
+body { font-family: sans-serif; background: #eef2f5; height: 100vh; }
+
+/* Каркас из flex (требование) */
+.app-layout {
+    display: flex;
+    height: 100%;
+}
+
+.sidebar {
+    width: 250px;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.main-area {
+    display: flex;
+    flex-direction: column; /* Заголовок сверху, контент снизу */
+    flex: 1; /* Занимает оставшееся место (сокращенная запись) */
+}
+
+.top-bar {
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.content-wrapper {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Демонстрация схлопывания margin (требование) */
+.margin-collapse-demo {
+    margin-bottom: 30px;
+    background: #fff;
+    padding: 10px;
+    /* Предотвращение схлопывания: */
+    overflow: hidden; 
+}
+.box-collapse {
+    background: #3498db;
+    color: white;
+    padding: 10px;
+    margin: 20px 0; /* Верхний и нижний марджин схлопнутся */
+}
+
+/* flex-wrap и align-content (требование) */
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start; /* Прижимает строки к верху */
+    gap: 15px; /* Сокращенная запись */
+}
+
+.card {
+    /* Сокращенная запись flex: grow shrink basis */
+    flex: 1 1 300px; 
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    min-width: 0; /* Важно для работы text-overflow во flex-элементах */
+}
+
+/* Свойство order (требование) */
+.order-first {
+    order: -1; /* Ставит карточку первой в списке */
+    border-left-color: red;
+}
+
+/* Overflow и обрезка длинного текста (требование) */
+.long-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

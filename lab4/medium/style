@@ -1,0 +1,63 @@
+/* Универсальный селектор */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Verdana', sans-serif;
+    line-height: 1.6; /* Доп. свойство */
+    background-color: rgb(245, 250, 245); /* RGB */
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    letter-spacing: 1px; /* Доп. свойство */
+}
+
+#site-title {
+    text-align: center;
+    text-transform: uppercase; /* Доп. свойство */
+    color: #2e8b57;
+}
+
+.main-content {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.section-title {
+    color: #a0522d;
+    font-weight: 700; /* Доп. свойство */
+    border-bottom: 2px solid #a0522d;
+    margin-bottom: 15px;
+}
+
+.featured-recipe {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.recipe-name {
+    font-style: italic; /* Доп. свойство */
+}
+
+/* СЕЛЕКТОР ПОТОМКА */
+.category-list li {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* ДОЧЕРНИЙ СЕЛЕКТОР */
+.category-list > li {
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}

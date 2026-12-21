@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Архитектор — Сайт-визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portfolio">
+    <header class="portfolio__header">
+        <div class="portfolio__brand">ARCH. STUDIO</div>
+        <nav class="portfolio__nav">
+            <a href="#projects" class="portfolio__link">Проекты</a>
+            <a href="#about" class="portfolio__link">Обо мне</a>
+        </nav>
+    </header>
+
+    <main class="portfolio__main">
+        <!-- Hero с крупной типографикой через clamp() -->
+        <section class="hero">
+            <h1 class="hero__title">Проектирование пространств</h1>
+            <p class="hero__subtitle">Минимализм, функциональность и свет</p>
+        </section>
+
+        <!-- Сетка проектов -->
+        <section class="projects" id="projects">
+            <h2 class="projects__title">Избранные проекты</h2>
+
+            <div class="projects__grid">
+                <article class="project project--featured">
+                    <div class="project__cover">01</div>
+                    <h3 class="project__name">Дом у озера</h3>
+                    <p class="project__meta">Частный дом • 2026</p>
+                </article>
+
+                <article class="project">
+                    <div class="project__cover">02</div>
+                    <h3 class="project__name">Культурный центр</h3>
+                    <p class="project__meta">Общественное здание • 2025</p>
+                </article>
+
+                <article class="project">
+                    <div class="project__cover">03</div>
+                    <h3 class="project__name">Бюро на крыше</h3>
+                    <p class="project__meta">Интерьер • 2025</p>
+                </article>
+
+                <article class="project project--wide">
+                    <div class="project__cover">04</div>
+                    <h3 class="project__name">Павильон света</h3>
+                    <p class="project__meta">Концепт • 2024</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2 class="about__title">Обо мне</h2>
+            <p class="about__text">Что-то обо мне.</p>
+        </section>
+    </main>
+
+    <footer class="portfolio__footer">
+        <p>&copy; 2026 Сапронова П. Д. Вариант 11.</p>
+    </footer>
+</body>
+</html>

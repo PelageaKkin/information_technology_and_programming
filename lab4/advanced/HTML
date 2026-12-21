@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Глоссарий терминов</title>
+    <!-- 1. ВНЕШНИЙ СПОСОБ -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 2. ВНУТРЕННИЙ СПОСОБ -->
+    <style>
+        .note {
+            color: rgb(100, 100, 100); /* RGB */
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <!-- ID селектор переопределяет цвет тега h1 (специфичность) -->
+        <h1 id="main-title">Глоссарий терминов</h1>
+        
+        <!-- Навигация -->
+        <nav class="alphabet-nav">
+            <a href="#">А</a>
+            <a href="#">Б</a>
+            <a href="#">В</a>
+            <a href="#">Г</a>
+            <a href="#">Д</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <p class="note">Введите термин для поиска:</p>
+        <!-- Селектор атрибута -->
+        <input type="text" class="search-input" placeholder="Поиск по глоссарию...">
+        
+        <div class="glossary-list">
+            <!-- Псевдоэлемент ::first-letter и ::before -->
+            <article class="term-card">
+                <h2 class="term-name">API</h2>
+                <p class="term-desc">Программный интерфейс приложения. Набор правил, по которым одни программы общаются с другими.</p>
+            </article>
+
+            <article class="term-card">
+                <h2 class="term-name">CSS</h2>
+                <p class="term-desc">Каскадные таблицы стилей. Язык описания внешнего вида документа.</p>
+            </article>
+
+            <article class="term-card">
+                <h2 class="term-name">DOM</h2>
+                <p class="term-desc">Объектная модель документа. Дерево элементов страницы, с которым работает JavaScript.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <!-- 3. ВСТРОЕННЫЙ СПОСОБ -->
+        <p style="color: navy; text-align: center;">© 2026 Web-Docs</p>
+    </footer>
+</body>
+</html>

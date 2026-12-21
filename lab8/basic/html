@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Dashboard - Базовый уровень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+    <!-- Шапка -->
+    <header class="dashboard__header header">
+        <div class="header__logo">MyTasks</div>
+        <div class="header__user">Сапронова П. Д.</div>
+    </header>
+
+    <!-- Боковое меню -->
+    <aside class="dashboard__sidebar sidebar">
+        <nav class="sidebar__nav">
+            <a href="#" class="sidebar__link sidebar__link--active">Главная</a>
+            <a href="#" class="sidebar__link">Настройки</a>
+        </nav>
+    </aside>
+
+    <!-- Основной контент -->
+    <main class="dashboard__main main-content">
+        <h1 class="main-content__title">Мои задачи</h1>
+
+        <div class="cards-grid">
+            <article class="task-card">
+                <h2 class="task-card__title">Сделать лабораторную</h2>
+                <p class="task-card__desc">По предмету ИТ и Программирование</p>
+                <button class="task-card__btn">Выполнено</button>
+            </article>
+
+            <article class="task-card">
+                <h2 class="task-card__title">Купить продукты</h2>
+                <p class="task-card__desc">Хлеб, молоко, яйца</p>
+                <button class="task-card__btn">Выполнено</button>
+            </article>
+
+            <article class="task-card">
+                <h2 class="task-card__title">Подготовить отчёт</h2>
+                <p class="task-card__desc">Собрать скриншоты и коммиты</p>
+                <button class="task-card__btn">В работе</button>
+            </article>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="dashboard__footer footer">
+        <p>&copy; 2026 Task Manager. Вариант 11.</p>
+    </footer>
+</body>
+</html>

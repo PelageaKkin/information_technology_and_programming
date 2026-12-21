@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кулинарный сайт</title>
+    <!-- 1. ВНЕШНИЙ СПОСОБ -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 2. ВНУТРЕННИЙ СПОСОБ -->
+    <style>
+        .site-slogan {
+            color: rgb(255, 140, 0); /* RGB */
+            text-align: center;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="site-title">Вкусные рецепты</h1>
+    <p class="site-slogan">Готовьте с удовольствием!</p>
+
+    <main class="main-content">
+        <section class="featured-recipe">
+            <h2 class="section-title">Рецепт дня</h2>
+            <div class="recipe-box">
+                <h3 class="recipe-name">Тыквенный крем-суп</h3>
+                <p class="recipe-time">Время приготовления: 40 минут</p>
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <h2 class="section-title">Популярные категории</h2>
+            <ul class="category-list">
+                <li class="category-item">Салаты</li>
+                <li class="category-item">Супы</li>
+                <li class="category-item">Горячее</li>
+                <li class="category-item">Десерты</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <!-- 3. ВСТРОЕННЫЙ СПОСОБ -->
+        <p style="color: #555555; text-transform: uppercase;">Кулинарный портал</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила посещения | Контактный зоопарк</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="rules-page">
+        <h1 class="rules-page__title">Правила посещения</h1>
+        <p class="rules-page__intro">Нажмите на вопрос, чтобы узнать подробности.</p>
+
+        <!-- Блок: accordion -->
+        <div class="accordion">
+            
+            <!-- Элемент 1 -->
+            <details class="accordion__item">
+                <summary class="accordion__summary">
+                    <span class="accordion__title">Можно ли кормить животных?</span>
+                </summary>
+                <div class="accordion__content-wrapper">
+                    <div class="accordion__content">
+                        <p>Кормить животных можно <strong>только специальным кормом</strong> из кассы зоопарка. Человеческая еда может навредить питомцам.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Элемент 2 -->
+            <details class="accordion__item">
+                <summary class="accordion__summary">
+                    <span class="accordion__title">Безопасно ли это для детей?</span>
+                </summary>
+                <div class="accordion__content-wrapper">
+                    <div class="accordion__content">
+                        <p>Да, все животные привиты и привыкли к людям. Дети до 3 лет должны находиться на территории под присмотром взрослых.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Элемент 3 -->
+            <details class="accordion__item">
+                <summary class="accordion__summary">
+                    <span class="accordion__title">Как правильно гладить животных?</span>
+                </summary>
+                <div class="accordion__content-wrapper">
+                    <div class="accordion__content">
+                        <ul class="accordion__list">
+                            <li class="accordion__list-item">Подходите медленно и спокойно.</li>
+                            <li class="accordion__list-item">Не кричите и не делайте резких движений.</li>
+                            <li class="accordion__list-item">Гладьте по спине, не трогайте глаза и уши.</li>
+                        </ul>
+                    </div>
+                </div>
+            </details>
+
+        </div>
+    </main>
+</body>
+</html>
