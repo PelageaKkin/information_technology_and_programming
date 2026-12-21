@@ -1,0 +1,21 @@
+@use "abstracts" as a;
+@use "base";
+@use "layout";
+@use "components";
+
+.platform-main {
+    grid-area: main;
+    padding: a.$space-md;
+    display: flex;
+    flex-direction: column;
+    gap: a.$space-lg;
+}
+
+.platform-footer {
+    grid-area: footer;
+    padding: a.$space-md;
+    text-align: center;
+    background: a.$color-primary;
+    color: a.contrast-color(a.$color-primary);
+    font-size: a.$font-sm;
+}

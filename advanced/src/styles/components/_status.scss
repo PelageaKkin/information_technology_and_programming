@@ -1,0 +1,16 @@
+@use "../abstracts" as a;
+
+@each $name, $color in a.$statuses {
+    .status--#{$name} {
+        background-color: $color;
+        color: a.contrast-color($color);
+    }
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: a.$font-xs;
+    font-weight: 600;
+}
