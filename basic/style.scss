@@ -1,0 +1,93 @@
+// Переменные
+$color-bg: #f4f6f9;
+$color-surface: #ffffff;
+$color-text: #1f2937;
+$color-muted: #6b7280;
+$color-primary: #1f3a5f;
+$color-ok: #16a34a;
+$color-wait: #d97706;
+$color-fail: #dc2626;
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: $color-bg;
+    color: $color-text;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.catalog {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    &__header {
+        margin-bottom: 20px;
+    }
+
+    &__title {
+        font-size: 1.6rem;
+        color: $color-primary;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 16px;
+    }
+}
+
+.supplier-card {
+    background-color: $color-surface;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid $color-primary;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    &__name {
+        font-size: 1.1rem;
+    }
+
+    &__meta {
+        font-size: 0.9rem;
+        color: $color-muted;
+    }
+
+    &--compact {
+        padding: 10px;
+    }
+
+    &--expanded {
+        padding: 24px;
+    }
+}
+
+.status {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    color: #fff;
+
+    &--ok {
+        background-color: $color-ok;
+    }
+
+    &--wait {
+        background-color: $color-wait;
+    }
+
+    &--fail {
+        background-color: $color-fail;
+    }
+}
