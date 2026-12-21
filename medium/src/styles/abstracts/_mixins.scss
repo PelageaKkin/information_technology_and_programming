@@ -1,0 +1,14 @@
+@use "variables" as v;
+
+@mixin from($bp) {
+    @media (min-width: $bp) {
+        @content;
+    }
+}
+
+@mixin card($padding: v.$space-md, $radius: v.$radius-md) {
+    background-color: v.$color-surface;
+    border: 1px solid v.$color-border;
+    border-radius: $radius;
+    padding: $padding;
+}
