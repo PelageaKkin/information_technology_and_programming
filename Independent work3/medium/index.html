@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления закупками - Средний уровень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="procurement">
+    <header class="procurement__header">
+        <h1 class="procurement__title">Панель управления закупками и снабжением</h1>
+    </header>
+
+    <main class="procurement__content">
+        <section class="procurement__section">
+            <h2>Поставщики</h2>
+            <div class="cards-grid">
+                <article class="card card--expanded">
+                    <h3 class="card__title">ООО «ТехноСнаб»</h3>
+                    <p class="card__text">Поставка офисной техники</p>
+                    <span class="status status--norm">Норма</span>
+                </article>
+
+                <article class="card">
+                    <h3 class="card__title">АО «ПромКомплект»</h3>
+                    <p class="card__text">Кабельная продукция</p>
+                    <span class="status status--warn">Предупреждение</span>
+                </article>
+
+                <article class="card card--compact">
+                    <h3 class="card__title">ИП Смирнов</h3>
+                    <p class="card__text">Задержка поставки</p>
+                    <span class="status status--crit">Критично</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="procurement__section">
+            <h2>График поставок</h2>
+            <ul class="schedule-list">
+                <li class="schedule-list__item">20.12.2026 - Офисная техника (ТехноСнаб)</li>
+                <li class="schedule-list__item">22.12.2026 - Кабель (ПромКомплект)</li>
+                <li class="schedule-list__item">25.12.2026 - Мебель (ИП Смирнов)</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

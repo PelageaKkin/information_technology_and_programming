@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронная площадка корпоративных закупок</title>
+    <script type="module" src="/src/main.js"></script>
+</head>
+<body class="platform">
+    <header class="platform-header">
+        <div class="platform-header__logo">PROCUREMENT HUB</div>
+        <div class="platform-header__user">Сапронова П. Д.</div>
+    </header>
+
+    <aside class="platform-sidebar">
+        <nav class="platform-sidebar__nav">
+            <a href="#" class="platform-sidebar__link platform-sidebar__link--active">Тендеры</a>
+            <a href="#" class="platform-sidebar__link">Поставщики</a>
+            <a href="#" class="platform-sidebar__link">Контракты</a>
+            <a href="#" class="platform-sidebar__link">Контроль поставок</a>
+        </nav>
+    </aside>
+
+    <main class="platform-main">
+        <h1>Электронная площадка корпоративных закупок</h1>
+
+        <section class="suppliers-grid">
+            <article class="procurement-card">
+                <h3 class="procurement-card__title">ООО «ТехноСнаб»</h3>
+                <p class="procurement-card__meta">ИНН 7701234567</p>
+                <span class="status status--success">Одобрен</span>
+            </article>
+
+            <article class="procurement-card procurement-card--expanded">
+                <h3 class="procurement-card__title">АО «ПромКомплект»</h3>
+                <p class="procurement-card__meta">ИНН 7707654321</p>
+                <span class="status status--warning">На проверке</span>
+            </article>
+
+            <article class="procurement-card procurement-card--compact">
+                <h3 class="procurement-card__title">ИП Смирнов</h3>
+                <p class="procurement-card__meta">ИНН 500100200300</p>
+                <span class="status status--danger">Отклонен</span>
+            </article>
+        </section>
+
+        <section>
+            <h2>Тендеры и контракты</h2>
+            <article class="tender-card">
+                <h3>Тендер №T-101: Офисная техника</h3>
+                <p class="tender-card__price">1 250 000 руб.</p>
+                <span class="status status--neutral">Сбор заявок</span>
+            </article>
+
+            <article class="contract-card">
+                <h3>Контракт №K-2026/04</h3>
+                <p class="contract-card__date">Срок поставки: 25.12.2026</p>
+                <span class="status status--success">В графике</span>
+            </article>
+        </section>
+    </main>
+
+    <footer class="platform-footer">
+        <p>&copy; 2026 Площадка закупок. Вариант 11.</p>
+    </footer>
+</body>
+</html>

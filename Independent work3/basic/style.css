@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.5;
+  padding: 20px;
+}
+
+.catalog {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.catalog__header {
+  margin-bottom: 20px;
+}
+.catalog__title {
+  font-size: 1.6rem;
+  color: #1f3a5f;
+}
+.catalog__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.supplier-card {
+  background-color: #ffffff;
+  padding: 18px;
+  border-radius: 8px;
+  border-left: 4px solid #1f3a5f;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.supplier-card__name {
+  font-size: 1.1rem;
+}
+.supplier-card__meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+.supplier-card--compact {
+  padding: 10px;
+}
+.supplier-card--expanded {
+  padding: 24px;
+}
+
+.status {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: #fff;
+}
+.status--ok {
+  background-color: #16a34a;
+}
+.status--wait {
+  background-color: #d97706;
+}
+.status--fail {
+  background-color: #dc2626;
+}
+
+/*# sourceMappingURL=style.css.map */

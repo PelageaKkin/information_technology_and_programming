@@ -1,0 +1,11 @@
+@use "../abstracts" as a;
+
+.tender-card {
+    @include a.card(a.$space-md, a.$radius-md);
+    border-left: 4px solid a.$color-accent;
+
+    &__price {
+        font-weight: 700;
+        color: a.$color-primary;
+    }
+}

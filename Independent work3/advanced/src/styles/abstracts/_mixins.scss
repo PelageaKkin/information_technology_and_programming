@@ -1,0 +1,26 @@
+@use "tokens" as t;
+
+@mixin from($breakpoint) {
+    @media (min-width: $breakpoint) {
+        @content;
+    }
+}
+
+@mixin to($breakpoint) {
+    @media (max-width: $breakpoint) {
+        @content;
+    }
+}
+
+@mixin grid-container($columns: 1, $gap: t.$space-md) {
+    display: grid;
+    grid-template-columns: repeat($columns, minmax(0, 1fr));
+    gap: $gap;
+}
+
+@mixin card($padding: t.$space-md, $radius: t.$radius-md) {
+    background: t.$color-surface;
+    border: 1px solid t.$color-border;
+    border-radius: $radius;
+    padding: $padding;
+}
