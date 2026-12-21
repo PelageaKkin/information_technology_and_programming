@@ -1,0 +1,32 @@
+@use "../abstracts" as a;
+
+.suppliers-grid {
+    @include a.grid-container(1, a.$space-md);
+
+    @include a.from(a.$bp-tablet) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include a.from(a.$bp-desktop) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.platform {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "sidebar"
+        "main"
+        "footer";
+    min-height: 100vh;
+
+    @include a.from(a.$bp-desktop) {
+        grid-template-columns: a.rem(240px) 1fr;
+        grid-template-areas:
+            "header header"
+            "sidebar main"
+            "footer footer";
+        grid-template-rows: auto 1fr auto;
+    }
+}

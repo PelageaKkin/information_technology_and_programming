@@ -1,0 +1,21 @@
+@use "../abstracts" as a;
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: a.$font-md;
+    line-height: 1.5;
+    color: a.$color-text;
+    background-color: a.$color-bg;
+}
+
+h1 {
+    font-size: a.$font-xl;
+}
+
+h2 {
+    font-size: a.$font-lg;
+}
+
+h3 {
+    font-size: a.$font-md;
+}
