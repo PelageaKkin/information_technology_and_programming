@@ -1,8 +1,0 @@
-@use "tokens" as t;
-
-$statuses: (
-    "success": t.$color-success,
-    "warning": t.$color-warning,
-    "danger": t.$color-danger,
-    "neutral": t.$color-muted
-);
